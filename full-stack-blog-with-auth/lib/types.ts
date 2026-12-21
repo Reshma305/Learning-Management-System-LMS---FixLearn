@@ -1,0 +1,1 @@
+export type Post={id:string;title:string;slug:string;excerpt:string|null;content:string;cover_url:string|null;created_at:string;updated_at:string;author_id:string;profiles?:{full_name:string|null;avatar_url:string|null}|null};
