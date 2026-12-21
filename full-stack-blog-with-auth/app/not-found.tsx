@@ -1,0 +1,1 @@
+import Link from "next/link";export default function NotFound(){return <main className="authPage"><div className="authCard"><span className="authIcon">?</span><h1>Story not found.</h1><p>This page may have moved or is still a draft.</p><Link className="button dark full" href="/">Back to Inkdrop</Link></div></main>}
